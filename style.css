@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+.card{
+    background-color: black;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 20px;
+    grid-gap: 5px 5px;
+    height: 650px;
+}
+
+.card img{
+    border: 1px solid black;
+    padding: 10px;
+    height: 150px;
+    width: 100%;
+    object-fit: fill;
+    aspect-ratio: 1;
+}
+
+.container{
+    background-color: black;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 20px;
+    grid-gap: 5px 5px;
+    height: 650px;
+}
+
+.container div{
+    border: 1px solid black;
+    padding: 30px;
+}
+
+.a1{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: darkmagenta;
+}
+
+.a2{
+    grid-row-start: 3;
+    grid-row-end: 4;
+    background-color: orange;
+}
+
+.a3{
+    background-color: violet;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+.a4{
+    background-color: dodgerblue;
+    grid-column-start: 3;
+    grid-column-end: 6;
+}
+
+.a5{
+    background-color: yellow;
+    grid-column-start: 5;
+    grid-column-end: 7;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+.a6{ 
+    background-color: gainsboro;
+    grid-column-start: 4;
+    grid-column-end: 6;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+
+.a7{
+    background-color: gainsboro;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}  
+
+.a8{
+    background-color: gainsboro;
+    grid-column-start: 6;
+    grid-column-end: 7;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.a9{
+    background-color: red;
+    grid-row-start: 4;
+    grid-row-end: 5;
+    grid-column-start: 3;
+    grid-column-end: 7;
+}
+
+.a10{
+    background-color: yellowgreen;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+
+.a11{
+    background-color: gainsboro;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.a12{
+    background-color: goldenrod;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 6;
+    grid-column-end: 7;
+}
+
+nav{
+    background-color: gainsboro;
+    text-align: center;
+}
+
+a{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
